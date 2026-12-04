@@ -1,1 +1,1 @@
-{"dataURL":"https://bea-tec.github.io/travelplan-data/facilities_all.json","facilityCount":7515,"notes":"温泉5件を追加（薫別温泉 不濁の湯、石部温泉 いでゆ荘、赤倉温泉源泉 管理小屋裏野天風呂、菰野温泉 せせらぎの湯、西之湯温泉）し、座標が実際の場所から500m以上ずれていた66件の座標を修正。全データ7,515件。","publishedAt":"2026-12-03","version":"2026-12-03-2"}
+{"dataURL": "https://bea-tec.github.io/travelplan-data/facilities_all.json", "facilityCount": 12085, "notes": "温泉の全国取り直し分を統合。温泉8,468件（確認済みの新規追加、足湯・休業中などの種別マークつき施設を含む）、全データ12,085件。", "publishedAt": "2026-12-04", "version": "2026-12-04"}
