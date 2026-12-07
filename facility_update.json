@@ -1,1 +1,7 @@
-{"dataURL": "https://bea-tec.github.io/travelplan-data/facilities_all.json", "facilityCount": 12085, "notes": "属性情報を更新：シルバー割引397件、障がい者割引312件、家族風呂615件、貸切風呂1,121件、混浴415件、ドッグラン456件、ペット同伴568件などを公式サイトで確認して反映。全データ12,085件。", "publishedAt": "2026-12-05", "version": "2026-12-05"}
+{
+ "dataURL": "https://bea-tec.github.io/travelplan-data/facilities_all.json",
+ "facilityCount": 12088,
+ "notes": "RVパーク4件を新規追加（RVパーク AQUAIGNIS湯の山、RVパーク ほしの里いわふね、RVパーク 南阿蘇ブルービーガーデン、RVパーク 笑顔の森むゆうせん）、RVパークライト Awaji Canvasを撤退のため削除。道の駅の変更なし。全データ12,088件。",
+ "publishedAt": "2026-12-07",
+ "version": "2026-12-07"
+}
