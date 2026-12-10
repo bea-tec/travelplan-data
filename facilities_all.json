@@ -25946,7 +25946,9 @@
   "website": "https://www.fruitsvillage.com/",
   "phone": "0439-38-2255",
   "fee": "電源利用料については、電源の有無の項目をご確認ください。 最新の料金は直接施設へ事前確認をお願いします。",
-  "checkInOut": "チェックイン ～／チェックアウト ～"
+  "checkInOut": "チェックイン ～／チェックアウト ～",
+  "hasPowerHookup": true,
+  "petFriendly": true
  },
  {
   "name": "柿山田オートキャンプガーデン",
@@ -42162,7 +42164,9 @@
   "latitude": 34.708335,
   "longitude": 135.11514,
   "website": "https://shiawasenomura.org/relax/hotspring.html",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasSeniorDiscount": true,
+  "hasDisabilityDiscount": true
  },
  {
   "name": "浦臼町温泉",
@@ -42398,7 +42402,8 @@
   "latitude": 34.376296,
   "longitude": 135.449879,
   "website": "https://www.shikimatsuri.jp/spa/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasSeniorDiscount": true
  },
  {
   "name": "洞輪沢温泉",
@@ -47271,7 +47276,8 @@
   "latitude": 33.606528,
   "longitude": 131.563203,
   "website": "https://www.ebisudani-spa.planning-support.ks-rondo.net/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasSeniorDiscount": true
  },
  {
   "name": "金屋温泉",
@@ -48497,7 +48503,8 @@
   "latitude": 37.752383,
   "longitude": 140.30499,
   "website": "http://www.takayuonsen.jp/attakayu/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasPrivateBath": true
  },
  {
   "name": "Seishin Sanso 高湯温泉 静心山荘",
@@ -49152,7 +49159,9 @@
   "latitude": 33.153404,
   "longitude": 131.137739,
   "website": "https://www.kunugiyu.com/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true,
+  "hasPrivateBath": true
  },
  {
   "name": "富温泉",
@@ -49331,7 +49340,8 @@
   "website": "https://www.gozenyu.com/",
   "petFriendly": false,
   "hasSeniorDiscount": true,
-  "hasDisabilityDiscount": true
+  "hasDisabilityDiscount": true,
+  "hasFamilyBath": true
  },
  {
   "name": "ラムネ温泉館",
@@ -50405,7 +50415,9 @@
   "latitude": 34.714157,
   "longitude": 136.047304,
   "website": "http://tsukigaseonsen.com/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasSeniorDiscount": true,
+  "hasDisabilityDiscount": true
  },
  {
   "name": "天塩川温泉",
@@ -51325,7 +51337,8 @@
   "website": "http://tenpyou.com/",
   "petFriendly": false,
   "hasSeniorDiscount": true,
-  "hasDisabilityDiscount": true
+  "hasDisabilityDiscount": true,
+  "hasFamilyBath": true
  },
  {
   "name": "三津屋温泉",
@@ -54189,7 +54202,8 @@
   "latitude": 36.763193,
   "longitude": 140.144647,
   "website": "https://hotel.travel.rakuten.co.jp/hotelinfo/dayuse/9581",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasPrivateBath": true
  },
  {
   "name": "白鳥の湯",
@@ -55856,7 +55870,8 @@
   "longitude": 139.210232,
   "website": "https://www.gorokaku.com/onsen/#anc04",
   "petFriendly": false,
-  "hasMixedBath": true
+  "hasMixedBath": true,
+  "hasPrivateBath": true
  },
  {
   "name": "老神温泉 金龍園",
@@ -59883,7 +59898,8 @@
   "longitude": 132.878766,
   "website": "https://www.spa-riraku.com/spa/",
   "petFriendly": false,
-  "hasSeniorDiscount": true
+  "hasSeniorDiscount": true,
+  "hasFamilyBath": true
  },
  {
   "name": "東道後温泉;久米之癒",
@@ -61715,7 +61731,8 @@
   "latitude": 38.053925,
   "longitude": 139.323318,
   "website": "http://www.shionoyu-tainai.com/about.html",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasSeniorDiscount": true
  },
  {
   "name": "みなと温泉;ほのかみ",
@@ -62282,7 +62299,8 @@
   "latitude": 37.600395,
   "longitude": 139.110164,
   "website": "https://www.bijinnoyu.jp/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasPrivateBath": true
  },
  {
   "name": "武雄温泉ユースホステル",
@@ -64998,7 +65016,8 @@
   "latitude": 32.161832,
   "longitude": 130.111213,
   "website": "https://www.town.nagashima.lg.jp/sightseeing/si0021/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true
  },
  {
   "name": "後楽温泉 ほのかの湯",
@@ -66713,7 +66732,8 @@
   "latitude": 40.77983,
   "longitude": 140.465775,
   "website": "https://t-ate.com/archives/2932.html",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true
  },
  {
   "name": "ウェルネスセンター しゃりき温泉",
@@ -66995,7 +67015,8 @@
   "latitude": 40.721322,
   "longitude": 140.590202,
   "website": "https://www.atca.info/spot/spot-361/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true
  },
  {
   "name": "久吉たけのこ温泉",
@@ -67026,7 +67047,9 @@
   "latitude": 38.491147,
   "longitude": 139.521478,
   "website": "https://www.sake3.com/spot/88",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasSeniorDiscount": true,
+  "hasDisabilityDiscount": true
  },
  {
   "name": "新発田温泉あやめの湯",
@@ -69295,7 +69318,9 @@
   "latitude": 32.7326,
   "longitude": 130.263123,
   "website": "https://www.seiunso.jp/kojigoku/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true,
+  "hasPrivateBath": true
  },
  {
   "name": "天然温泉＆ホットヨガ;諫早もとの湯",
@@ -70364,7 +70389,8 @@
   "latitude": 33.227203,
   "longitude": 130.044158,
   "website": "https://www.nanaironoyu.com/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true
  },
  {
   "name": "幸徳温泉",
@@ -71887,7 +71913,8 @@
   "latitude": 34.928152,
   "longitude": 136.338973,
   "website": "https://www.diamond-s.co.jp/yappon/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true
  },
  {
   "name": "大山田温泉;さるびの",
@@ -72269,7 +72296,8 @@
   "website": "https://www.satominoyu.com/",
   "petFriendly": false,
   "hasFamilyBath": true,
-  "hasPrivateBath": true
+  "hasPrivateBath": true,
+  "hasSeniorDiscount": true
  },
  {
   "name": "西春別温泉クローバーハウス",
@@ -72485,7 +72513,9 @@
   "latitude": 33.11432,
   "longitude": 131.186197,
   "website": "http://sujiyu-onsen.com/hotspring/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true,
+  "hasPrivateBath": true
  },
  {
   "name": "おやど木曽温泉",
@@ -72901,7 +72931,8 @@
   "latitude": 39.966087,
   "longitude": 139.746,
   "website": "http://www.namahage.ne.jp/~yumoto/index.html/spa.html",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasPrivateBath": true
  },
  {
   "name": "大田原温泉 ホテル龍城苑",
@@ -74273,7 +74304,8 @@
   "latitude": 32.71895,
   "longitude": 130.20208,
   "website": "https://obama.or.jp/onsen/wakihama-onsen/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasPrivateBath": true
  },
  {
   "name": "雲仙小浜温泉 寿楽",
@@ -74385,7 +74417,8 @@
   "longitude": 130.017357,
   "website": "https://kagamiyamaonsenchaya.com/",
   "petFriendly": false,
-  "hasSeniorDiscount": true
+  "hasSeniorDiscount": true,
+  "hasFamilyBath": true
  },
  {
   "name": "大森健康温泉",
@@ -74780,7 +74813,8 @@
   "latitude": 35.218011,
   "longitude": 132.908279,
   "website": "https://www.yunouekan.net/spa.html",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasPrivateBath": true
  },
  {
   "name": "長井あやめ温泉 ニュー桜湯",
@@ -75702,7 +75736,9 @@
   "latitude": 40.553376,
   "longitude": 140.604371,
   "website": "https://asigezawa.com/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true,
+  "hasPrivateBath": true
  },
  {
   "name": "Kasumi Onsen (Yurihonjo)",
@@ -75891,7 +75927,7 @@
   "latitude": 36.86855,
   "longitude": 139.394539,
   "hasFamilyBath": false,
-  "hasPrivateBath": false,
+  "hasPrivateBath": true,
   "hasMixedBath": true,
   "isWildSpring": false,
   "website": "http://www.naf.co.jp/kaniyu/higaeri.stm"
@@ -76165,7 +76201,7 @@
   "latitude": 34.384997,
   "longitude": 133.384009,
   "hasFamilyBath": true,
-  "hasPrivateBath": false,
+  "hasPrivateBath": true,
   "hasMixedBath": false,
   "isWildSpring": false,
   "website": "https://www.keishokan.com/"
@@ -80280,7 +80316,8 @@
   "longitude": 136.841396,
   "website": "https://www.todaya.co.jp/",
   "petFriendly": false,
-  "hasPrivateBath": true
+  "hasPrivateBath": true,
+  "hasFamilyBath": true
  },
  {
   "name": "日帰り温泉 湯の庄",
@@ -81362,7 +81399,8 @@
   "latitude": 34.682412,
   "longitude": 135.452024,
   "website": "https://www.hananomori2026.com/",
-  "petFriendly": true
+  "petFriendly": true,
+  "hasDogRun": true
  },
  {
   "name": "Uni Coffee Roastery",
@@ -90130,7 +90168,8 @@
   "latitude": 36.542624,
   "longitude": 140.515548,
   "website": "https://mandarazi.com/",
-  "petFriendly": false
+  "petFriendly": false,
+  "hasFamilyBath": true
  },
  {
   "name": "ひたち湯海の宿 はぎ屋",
@@ -94609,7 +94648,8 @@
   "area": "三重県三重郡菰野町菰野8625",
   "latitude": 35.014771,
   "longitude": 136.441685,
-  "website": "kuranosuke.com"
+  "website": "kuranosuke.com",
+  "hasPrivateBath": true
  },
  {
   "name": "季の邸 鍋田川",
@@ -102496,7 +102536,8 @@
   "area": "静岡県富士宮市山宮3670-1",
   "latitude": 35.28029804,
   "longitude": 138.63858611,
-  "website": "anmonoyu.com"
+  "website": "anmonoyu.com",
+  "hasDisabilityDiscount": true
  },
  {
   "name": "あさぎり温泉 風の湯",
@@ -109158,7 +109199,9 @@
   "area": "福島県石川郡石川町板橋字塩ノ沢98",
   "latitude": 37.085986,
   "longitude": 140.467253,
-  "website": "fukushima-sioya.com"
+  "website": "fukushima-sioya.com",
+  "hasFamilyBath": true,
+  "hasPrivateBath": true
  },
  {
   "name": "会津東山温泉 二洸旅館",
@@ -113115,7 +113158,8 @@
   "area": "兵庫県赤穂市御崎131",
   "latitude": 34.728441,
   "longitude": 134.410001,
-  "website": "http://akoudonkairo.jp/"
+  "website": "http://akoudonkairo.jp/",
+  "hasPrivateBath": true
  },
  {
   "name": "赤穂温泉 鹿久居荘",
@@ -118790,7 +118834,8 @@
   "longitude": 139.32312964,
   "website": "https://shionoyu-tainai.com/",
   "hasMixedBath": false,
-  "isWildSpring": false
+  "isWildSpring": false,
+  "hasSeniorDiscount": true
  },
  {
   "name": "塩ノ又温泉 湯元荘",
@@ -123459,7 +123504,9 @@
   "longitude": 137.426556,
   "website": "https://furobakka.com/",
   "hasMixedBath": false,
-  "isWildSpring": false
+  "isWildSpring": false,
+  "hasFamilyBath": true,
+  "hasPrivateBath": true
  },
  {
   "name": "呉羽ハイツ",
@@ -127130,7 +127177,9 @@
   "latitude": 34.769467,
   "longitude": 134.603125,
   "website": "https://www.aboshi-refre.jp/spa.html",
-  "note": "足湯"
+  "note": "足湯",
+  "hasSeniorDiscount": true,
+  "hasDisabilityDiscount": true
  },
  {
   "name": "コナミスポーツクラブ明石大久保",
@@ -128221,7 +128270,7 @@
   "latitude": 32.046743,
   "longitude": 130.766722,
   "website": "http://kiyoumahcionsen-matuoriyokan.com/spa.html",
-  "hasFamilyBath": false,
+  "hasFamilyBath": true,
   "hasPrivateBath": false,
   "hasMixedBath": false,
   "isWildSpring": false,
