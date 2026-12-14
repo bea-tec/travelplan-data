@@ -1,7 +1,7 @@
 {
  "dataURL": "https://bea-tec.github.io/travelplan-data/facilities_all.json",
- "facilityCount": 12088,
- "notes": "属性アップデート第3ラウンド：Airから直接取得した公式サイト本文200件を照合し、家族風呂18件・貸切風呂17件・シルバー割引9件・障がい者割引5件など新規フラグ52件を追加。全データ12,088件。",
- "publishedAt": "2026-12-10",
- "version": "2026-12-10"
+ "facilityCount": 12092,
+ "notes": "RVパーク新規4件（よかよか・河内サイクリングセンター・オレンジ・BAY MARINA）を追加、道の駅は変更なし。全データ12,092件。",
+ "publishedAt": "2026-12-14",
+ "version": "2026-12-14"
 }
