@@ -1,7 +1,7 @@
 {
  "dataURL": "https://bea-tec.github.io/travelplan-data/facilities_all.json",
- "facilityCount": 12098,
- "notes": "RVパーク新規7件（サンライズ・SHINMAIKO OCEAN BASE・勝浦守谷・るりいろヒルズ淡路・ローソン四万十具同店・グリーン・パークほどの・たかくまモーターパーク）を追加、彦根トラックステーション（がてんの宿）1件を取消、天然温泉くじゃく荘を川棚大崎自然公園に名称変更。道の駅は変更なし。全データ12,098件。",
- "publishedAt": "2026-12-21",
- "version": "2026-12-21"
+ "facilityCount": 12103,
+ "notes": "RVパーク新規7件（スラックキャンプ大洗ベース・水島ドギーズビーチ・SolViento湘南国際村・善通寺・道の駅水の郷さわら・すとろべりぃあいすバラ園・出戸浜）を追加、キャンピングカーレンタル MARUOU・8610 RVパークの2件を取消、南砺市クリエイタープラザに冬季休業中を明記、BREEZE TATEYAMAの表記を変更。道の駅は変更なし。全データ12,103件。",
+ "publishedAt": "2026-12-28",
+ "version": "2026-12-28"
 }

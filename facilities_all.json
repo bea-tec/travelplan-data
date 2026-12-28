@@ -16660,7 +16660,7 @@
   "hasDogRun": true
  },
  {
-  "name": "CAMPGROUND BREEZE TATEYAMA（旧 BREEZE Family Camp）",
+  "name": "CAMPGROUND BREEZE TATEYAMA（ブリーズ館山）",
   "category": "RVパーク",
   "prefecture": "千葉県",
   "area": "千葉県館山市那古1672-6",
@@ -17574,7 +17574,7 @@
   "petFriendly": true
  },
  {
-  "name": "RVパーク 南砺市クリエイタープラザ",
+  "name": "【冬季休業中】RVパーク 南砺市クリエイタープラザ",
   "category": "RVパーク",
   "prefecture": "富山県",
   "area": "富山県南砺市立野原東1514-18",
@@ -20712,20 +20712,6 @@
   "checkInOut": "チェックイン 12:00 ～ 21:00／チェックアウト 特になし ～ 10:00"
  },
  {
-  "name": "RVパーク キャンピングカーレンタル MARUOU",
-  "category": "RVパーク",
-  "prefecture": "大阪府",
-  "area": "大阪府大阪市住吉区万代5-14-5",
-  "latitude": 34.614563,
-  "longitude": 135.502502,
-  "website": "https://maruou.com/",
-  "hasPowerHookup": true,
-  "phone": "06-4703-5861",
-  "fee": "一般：月～木 １泊につき 5,500円／一般：金土日祝、祝前日 1泊につき 6,600円",
-  "checkInOut": "チェックイン 13:00 ～ 19:00／チェックアウト 0:00 ～ 9:00",
-  "petFriendly": true
- },
- {
   "name": "RVパーク 但馬の杜 COMOREBI Village",
   "category": "RVパーク",
   "prefecture": "兵庫県",
@@ -22337,22 +22323,6 @@
   "phone": "0885-44-0112",
   "fee": "1泊 2,000円／1台(トレーラー含む) ※途中出入り可 【利用可能台数】2台 ※RVパーク専用スペースへの入り口が狭くなっており、高さ2.9mを超える車両は道の駅大型車両スペースでのご利用となります。 電源利用料については、電源の有無の項目をご確認ください。 最新の料金は直接施設へ事前確認をお願いします。",
   "checkInOut": "チェックイン 13:00 ～ 17:00／チェックアウト 10:00 ～ 10:00"
- },
- {
-  "name": "8610 RVパーク",
-  "category": "RVパーク",
-  "prefecture": "香川県",
-  "area": "香川県高松市牟礼町牟礼3162-1",
-  "latitude": 34.349121,
-  "longitude": 134.132751,
-  "website": "https://web.rv-park.jp/spaces/detail/378",
-  "hasDogRun": true,
-  "petFriendly": true,
-  "hasPowerHookup": true,
-  "hasOnsen": true,
-  "phone": "090-1323-0278",
-  "fee": "一般：1泊・1台 6,000円",
-  "checkInOut": "チェックイン 12:00 ～ 21:00／チェックアウト 6:00 ～ 11:00"
  },
  {
   "name": "RVパーク仏生山の森",
@@ -130760,5 +130730,111 @@
   "phone": "080-8569-2175",
   "fee": "一般：1泊 3,300円",
   "checkInOut": "チェックイン 15:00 ～ 16:00／チェックアウト 6:00 ～ 10:00"
+ },
+ {
+  "name": "テント設営不可(車中泊限定・テント泊不可) RVパークライト 貸切プライベートRVパークスラックキャンプ大洗ベース",
+  "category": "RVパーク",
+  "prefecture": "茨城県",
+  "area": "茨城県東茨城郡大洗町成田町4355-2",
+  "latitude": 36.288301,
+  "longitude": 140.556826,
+  "website": "https://web.rv-park.jp/spaces/detail/650",
+  "petFriendly": true,
+  "hasPowerHookup": true,
+  "hasOnsen": null,
+  "phone": "0487865190",
+  "fee": "一般：1泊・1台(1グループ)につき 3,300円",
+  "checkInOut": "チェックイン 13:00 ～ 22:00／チェックアウト 特になし ～ 11:00"
+ },
+ {
+  "name": "水島ドギーズビーチ RVパーク",
+  "category": "RVパーク",
+  "prefecture": "福井県",
+  "area": "福井県敦賀市色浜24号1-1",
+  "latitude": 35.727243,
+  "longitude": 136.036325,
+  "website": "https://mizushima-doggies.jp/",
+  "petFriendly": true,
+  "hasPowerHookup": true,
+  "hasOnsen": null,
+  "hasDogRun": true,
+  "phone": "090-8670-1580",
+  "fee": "一般：1泊・1台につき 7,700円〜",
+  "checkInOut": "チェックイン 12:00 ～ 17:00／チェックアウト 10:00 ～"
+ },
+ {
+  "name": "SolViento RVパーク湘南国際村",
+  "category": "RVパーク",
+  "prefecture": "神奈川県",
+  "area": "神奈川県横須賀市湘南国際村1-1-8",
+  "latitude": 35.252514,
+  "longitude": 139.606536,
+  "website": null,
+  "petFriendly": true,
+  "hasPowerHookup": true,
+  "hasOnsen": null,
+  "phone": "090-6652-0456",
+  "fee": "一般：【サイトＡ】１泊・１台につき（４名様まで） 6,600円／【サイトＢ】１泊・１台につき（４名様まで） 5,500円",
+  "checkInOut": "チェックイン 16:00 ～ 22:00／チェックアウト 特になし ～ 10:00"
+ },
+ {
+  "name": "RVパーク 善通寺",
+  "category": "RVパーク",
+  "prefecture": "香川県",
+  "area": "香川県善通寺市吉原町542",
+  "latitude": 34.22763,
+  "longitude": 133.753428,
+  "website": null,
+  "petFriendly": true,
+  "hasPowerHookup": true,
+  "hasOnsen": null,
+  "phone": "08019244818",
+  "fee": "一般：1泊1台 3,300円",
+  "checkInOut": "チェックイン 12:00 ～ 23:00／チェックアウト 8:00 ～ 12:00"
+ },
+ {
+  "name": "RVパーク 道の駅水の郷さわら",
+  "category": "RVパーク",
+  "prefecture": "千葉県",
+  "area": "千葉県香取市佐原イ3981-2",
+  "latitude": 35.895795,
+  "longitude": 140.506716,
+  "website": null,
+  "petFriendly": true,
+  "hasPowerHookup": true,
+  "hasOnsen": null,
+  "phone": "0478-50-1183",
+  "fee": "一般：1泊 2,970円",
+  "checkInOut": "チェックイン 13:00 ～ 17:00／チェックアウト 8:00 ～ 11:00"
+ },
+ {
+  "name": "RVパーク すとろべりぃあいすバラ園",
+  "category": "RVパーク",
+  "prefecture": "京都府",
+  "area": "京都府舞鶴市福来120",
+  "latitude": 35.446853,
+  "longitude": 135.347755,
+  "website": "http://strawberryice.jp/",
+  "petFriendly": true,
+  "hasPowerHookup": true,
+  "hasOnsen": null,
+  "phone": "090-3466-4836",
+  "fee": "一般：１泊 5,280円",
+  "checkInOut": "チェックイン 16:00 ～ 22:00／チェックアウト 特になし ～ 10:00"
+ },
+ {
+  "name": "出戸浜RVパーク",
+  "category": "RVパーク",
+  "prefecture": "秋田県",
+  "area": "秋田県潟上市天王字下浜山156-2",
+  "latitude": 39.840908,
+  "longitude": 140.012269,
+  "website": null,
+  "petFriendly": true,
+  "hasPowerHookup": true,
+  "hasOnsen": null,
+  "phone": "018-838-1636",
+  "fee": "一般：1泊・1台につき 4,400円",
+  "checkInOut": "チェックイン 13:00 ～ 17:00／チェックアウト 6:00 ～ 11:00"
  }
 ]
